@@ -1,0 +1,14 @@
+# Node.js dependencies
+node_modules/
+
+# TypeScript build output
+dist/
+
+# Logs
+*.log
+
+# MacOS files
+.DS_Store
+
+# Optional: editor files
+.vscode/
